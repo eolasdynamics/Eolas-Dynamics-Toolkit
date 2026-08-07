@@ -31,3 +31,14 @@ A collection of practical engineering calculators and utilities developed under 
 ## Status
 
 🚧 Under Development
+## Project Status
+
+Active Development
+
+---
+
+## Author
+
+**James McGinty** |
+**Energy Systems Engineering Student** |
+Founder, **Eolas Dynamics**
