@@ -62,5 +62,5 @@ Active Development
 ## Author
 
 **James McGinty**
-
+**Energy Systems Engineering Student**
 Founder, **Eolas Dynamics**
